@@ -1,6 +1,6 @@
 
 import React, { useState, useEffect } from 'react';
-import { dbService } from './services/db';
+import { dbService } from "./db";
 import { SiteData, Activity, Magazine, MagazineCategory } from './types';
 import { 
   X, Calendar, Eye, EyeOff, Home, ArrowRight, Instagram, Mail, Phone, Lock, ChevronRight, Menu
